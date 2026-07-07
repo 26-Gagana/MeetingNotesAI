@@ -1,0 +1,9 @@
+Manager: Welcome everyone.
+
+Rahul: I will finish the login module by Friday.
+
+Anjali: I will complete the dashboard UI by Thursday.
+
+Priya: I can prepare testing by Monday.
+
+Manager: Great. Rahul will also handle backend integration by Friday.

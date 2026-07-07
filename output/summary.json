@@ -1,0 +1,31 @@
+{
+    "summary": "The team discussed their tasks and deadlines. Rahul will finish the login module and handle backend integration by Friday. Anjali will complete the dashboard UI by Thursday and Priya will prepare testing by Monday.",
+    "decisions": [
+        "Rahul will handle backend integration",
+        "Rahul will finish the login module",
+        "Anjali will complete the dashboard UI",
+        "Priya will prepare testing"
+    ],
+    "action_items": [
+        {
+            "owner": "Rahul",
+            "task": "finish the login module",
+            "due_date": "Friday"
+        },
+        {
+            "owner": "Rahul",
+            "task": "handle backend integration",
+            "due_date": "Friday"
+        },
+        {
+            "owner": "Anjali",
+            "task": "complete the dashboard UI",
+            "due_date": "Thursday"
+        },
+        {
+            "owner": "Priya",
+            "task": "prepare testing",
+            "due_date": "Monday"
+        }
+    ]
+}

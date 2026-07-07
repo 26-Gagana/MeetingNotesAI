@@ -1,0 +1,95 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed, #06b6d4);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: rgba(0,0,0,0.25);
+    backdrop-filter: blur(15px);
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(18px);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.35);
+}
+
+.card h5,
+.card h3,
+.card p {
+    color: white;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 12px;
+}
+
+textarea {
+    resize: none;
+}
+
+.btn {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+/* Drag & Drop Upload */
+
+.drop-zone{
+
+    border:3px dashed rgba(255,255,255,.6);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.drop-zone:hover{
+
+    background:rgba(255,255,255,.08);
+
+}
+
+.dragover{
+
+    background:rgba(255,255,255,.18);
+
+    transform:scale(1.02);
+
+}
+
+.upload-content h1{
+
+    font-size:60px;
+
+}
+
+.upload-content p{
+
+    margin:0;
+
+    opacity:.8;
+
+}

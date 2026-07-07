@@ -1,0 +1,95 @@
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    transition:.3s;
+
+}
+
+.light-mode{
+
+    background:#f4f7fb;
+
+    color:#222;
+
+}
+
+.dark-mode{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.navbar{
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+.stat-card{
+
+    border-radius:20px;
+
+    padding:25px;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.chart-card{
+
+    border-radius:20px;
+
+    padding:20px;
+
+}
+
+.table-card{
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.dark-mode .card{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+.dark-mode table{
+
+    color:white;
+
+}
+
+.theme-btn{
+
+    border-radius:50%;
+
+    width:45px;
+
+    height:45px;
+
+}
+
+.card{
+
+    border:none;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
